@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية سارة لتحفيظ القرآن — حصص أونلاين للأطفال والكبار</title>
+<meta name="description" content="حصص قرآن فردية أونلاين مع معلم ومعلمة متخصصين. حصة تجريبية مجانية. Online one-to-one Quran lessons, free trial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0F4C3A;--g2:#1B6B52;--gold:#C9A24B;--cream:#FAF6EC;--ink:#17261F;--mut:#5B6B63;--card:#fff;--line:#E6DFCB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--cream);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--gold);color:#2B2208;font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--g);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:10px}
+.nav .r{display:flex;align-items:center;gap:10px}
+.logo{font-family:'Amiri',serif;font-size:30px;font-weight:700;color:#fff;text-decoration:none;letter-spacing:.5px}
+.logo small{display:block;font-family:'Cairo';font-size:12px;font-weight:400;color:#cfe3d9;margin-top:-8px}
+.lang{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:999px;padding:6px 16px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.hero{padding:40px 0 70px;display:grid;gap:30px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.35;font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#d6e8df;font-size:19px;max-width:560px;margin:14px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.pill{display:inline-block;background:rgba(255,255,255,.12);padding:4px 14px;border-radius:999px;font-size:14px;margin-bottom:14px}
+</style>
+<header class="top">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="logo" href="#"><span data-i="logo">سارة</span><small data-i="logo_sub">أكاديمية لتحفيظ القرآن الكريم</small></a>
+      <div class="r">
+        <button class="lang" id="lb" type="button">English</button>
+        <a class="btn" href="#trial" style="padding:9px 20px;font-size:15px" data-i="nav_trial">حصة تجريبية مجانية</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="pill" data-i="pill">حصص فردية مباشرة عبر الإنترنت</span>
+        <h1 data-i="h1">ابنك يحفظ القرآن ويتقن التلاوة <span>وهو في بيتك</span>، في أي مكان في العالم</h1>
+        <p data-i="hero_p">معلم للأطفال والشباب، ومعلمة للبنات والنساء. مواعيد على مزاجك، ومتابعة أسبوعية تصلك أنت كولي أمر. ابدأ بحصة تجريبية مجانية ثم قرر.</p>
+        <div class="cta">
+          <a class="btn" href="#trial" data-i="b_book">احجز حصتك التجريبية</a>
+          <a class="btn alt" href="#packages" data-i="b_pk">شوف الباقات</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:18px 20px;text-align:center;font-weight:700;color:var(--g)}
+@media(min-width:760px){.strip .wrap{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="strip">
+  <div class="wrap">
+    <div data-i="s1">حصة تجريبية مجانية</div>
+    <div data-i="s2">حصص فردية أو مجموعات صغيرة</div>
+    <div data-i="s3">مواعيد مرنة حسب بلدك</div>
+    <div data-i="s4">تقرير متابعة لولي الأمر</div>
+  </div>
+</section>
+
+<style>
+.sec{padding:60px 0}
+.sec h2{font-size:clamp(26px,4.5vw,36px);color:var(--g);font-weight:800;margin-bottom:8px}
+.sec .sub{color:var(--mut);margin-bottom:30px;max-width:620px}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step b{display:inline-flex;width:40px;height:40px;border-radius:50%;background:var(--g);color:var(--gold);align-items:center;justify-content:center;font-size:20px;margin-bottom:10px}
+.step h3{font-size:20px;margin-bottom:4px}
+.step p{color:var(--mut);font-size:16px}
+</style>
+<section class="sec">
+  <div class="wrap">
+    <h2 data-i="how_h">إزاي تبدأ؟ ٣ خطوات بسيطة</h2>
+    <p class="sub" data-i="how_sub">من أول رسالة لحد أول حصة، مفيش تعقيد.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3 data-i="st1h">احجز حصة تجريبية</h3><p data-i="st1p">املأ البيانات تحت أو راسلنا واتساب، ونحدد لك موعد يناسب توقيت بلدك.</p></div>
+      <div class="step"><b>2</b><h3 data-i="st2h">تعرّف على معلمك</h3><p data-i="st2p">تقييم مستوى الطالب في التلاوة والحفظ، وتحديد هدف واضح: تجويد، حفظ، أو مراجعة.</p></div>
+      <div class="step"><b>3</b><h3 data-i="st3h">اختر باقتك وابدأ</h3><p data-i="st3p">لو الحصة عجبتك، اختر الباقة المناسبة وابدأ الجدول الأسبوعي.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tch{display:grid;gap:16px}
+@media(min-width:760px){.tch{grid-template-columns:repeat(2,1fr)}}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.tc .ic{font-size:34px;line-height:1}
+.tc h3{color:var(--g);font-size:21px;margin:8px 0 2px}
+.tc p{color:var(--mut);font-size:16px}
+.tc span{display:inline-block;margin-top:10px;background:#EAF3EE;color:var(--g);font-weight:700;font-size:14px;padding:2px 12px;border-radius:999px}
+</style>
+<section class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <h2 data-i="t_h">معلمون ومعلمات، كل فئة مع من يناسبها</h2>
+    <p class="sub" data-i="t_sub">الحصص بتتم دايماً بين الطالب ومعلم من نفس الفئة، لراحة الأسرة وتركيز الطالب.</p>
+    <div class="tch">
+      <div class="tc"><div class="ic">👨‍🏫</div><h3 data-i="t1h">معلم للأطفال والشباب</h3><p data-i="t1p">حصص للأولاد والشباب: حفظ، مراجعة، وتصحيح التلاوة بأسلوب مشجع يناسب السن.</p><span data-i="t1s">للأولاد والشباب والرجال</span></div>
+      <div class="tc"><div class="ic">👩‍🏫</div><h3 data-i="t2h">معلمة للبنات والنساء</h3><p data-i="t2p">حصص للبنات والسيدات مع معلمة، في جو مريح ومواعيد مرنة تناسب ظروف الأسرة.</p><span data-i="t2s">للبنات والسيدات</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.nonar{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nonar .en{font-weight:700;color:var(--gold);direction:ltr;text-align:right;margin-bottom:6px;font-size:17px}
+html[lang=en] .nonar .en{display:none}
+.lv{display:grid;gap:14px}
+@media(min-width:760px){.lv{grid-template-columns:repeat(3,1fr)}}
+.lvc{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:20px}
+.lvc b{color:var(--g);font-size:18px;display:block;margin-bottom:2px}
+.lvc p{color:var(--mut);font-size:16px}
+.nonar .btn{margin-top:22px;background:var(--g);color:#fff}
+</style>
+<section class="sec nonar" id="non-arabic">
+  <div class="wrap">
+    <div class="en">Learn to read the Quran from scratch — for non-Arabic speakers</div>
+    <h2 data-i="na_h">تعليم القرآن لغير الناطقين بالعربية</h2>
+    <p class="sub" data-i="na_sub">لو أنت أو ابنك ما بتتكلموش عربي، تقدر تبدأ من الصفر خطوة بخطوة، بدون خجل وبدون ضغط.</p>
+    <div class="lv">
+      <div class="lvc"><b data-i="l1h">١. الحروف والنطق</b><p data-i="l1p">تعلّم الحروف العربية ومخارجها، والقاعدة النورانية، بنطق صحيح من البداية.</p></div>
+      <div class="lvc"><b data-i="l2h">٢. القراءة الصحيحة</b><p data-i="l2p">الانتقال من الحروف إلى الكلمات ثم الآيات، مع تصحيح مباشر في كل حصة.</p></div>
+      <div class="lvc"><b data-i="l3h">٣. التجويد والحفظ</b><p data-i="l3p">أحكام التجويد الأساسية، ثم البدء بحفظ السور القصيرة بخطة تناسب مستواك.</p></div>
+    </div>
+    <p class="sub" style="margin-top:16px;margin-bottom:0" data-i="na_note">الشرح مبسّط بالإنجليزية، والحصص فردية وهادئة، وبنفس الباقات والأسعار.</p>
+    <a class="btn pick" data-plan="p0" data-cat="t4" href="#trial" data-i="na_btn">احجز حصة تجريبية مجانية</a>
+  </div>
+</section>
+
+<style>
+.why{background:var(--g);color:#fff}
+.why h2{color:#fff}
+.why .sub{color:#cfe3d9}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+.feat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:20px}
+.feat h3{color:var(--gold);font-size:19px;margin-bottom:2px}
+.feat p{color:#dcebe4;font-size:16px}
+</style>
+<section class="sec why">
+  <div class="wrap">
+    <h2 data-i="why_h">ليه أكاديمية سارة؟</h2>
+    <p class="sub" data-i="why_sub">مصممة لولي الأمر المشغول ولأبناء الجاليات اللي محتاجين ارتباط حقيقي بالقرآن واللغة العربية.</p>
+    <div class="grid">
+      <div class="feat"><h3 data-i="f1h">تركيز فردي</h3><p data-i="f1p">كل حصة مخصصة لمستوى الطالب، مش حصة جماعية مزدحمة.</p></div>
+      <div class="feat"><h3 data-i="f2h">مواعيد تناسب بلدك</h3><p data-i="f2p">سعودية، إمارات، أوروبا، أمريكا: نرتب الحصص على توقيتك.</p></div>
+      <div class="feat"><h3 data-i="f3h">متابعة لولي الأمر</h3><p data-i="f3p">ملخص دوري عن اللي اتحفظ واللي محتاج مراجعة، عشان تكون عارف التقدم.</p></div>
+      <div class="feat"><h3 data-i="f4h">للأطفال والكبار</h3><p data-i="f4p">أسلوب بسيط ومشجع للصغار، وبرنامج مرن للكبار والمبتدئين.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pk{display:grid;gap:16px}
+@media(min-width:860px){.pk{grid-template-columns:repeat(3,1fr)}}
+.plan{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:28px 24px;position:relative;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--gold);box-shadow:0 10px 30px rgba(15,76,58,.12)}
+.plan .tag{position:absolute;top:-14px;inset-inline-start:20px;background:var(--gold);color:#2B2208;font-size:13px;font-weight:800;padding:2px 14px;border-radius:999px}
+.plan h3{font-size:22px;color:var(--g)}
+.plan .pr{font-size:44px;font-weight:800;line-height:1.2;margin:8px 0 0}
+.plan .pr small{font-size:16px;font-weight:600;color:var(--mut)}
+.plan ul{list-style:none;margin:16px 0 22px;flex:1}
+.plan li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.plan li::before{content:"✓ ";color:var(--g2);font-weight:800}
+.plan .btn{text-align:center;width:100%}
+.note{margin-top:16px;color:var(--mut);font-size:15px;text-align:center}
+</style>
+<section class="sec" id="packages">
+  <div class="wrap">
+    <h2 data-i="pk_h">الباقات</h2>
+    <p class="sub" data-i="pk_sub">كل باقة شهرية. الأسعار بالدولار الأمريكي. الحصة مدتها ٣٠ دقيقة.</p>
+    <div class="pk">
+      <div class="plan">
+        <h3 data-i="n1">البداية</h3>
+        <div class="pr"><span>15</span> <small data-i="per">$ / شهر</small></div>
+        <ul><li data-i="a1">٤ حصص شهرياً (حصة أسبوعياً)</li><li data-i="a2">حصص فردية</li><li data-i="a3">تقرير شهري لولي الأمر</li></ul>
+        <a class="btn pick" data-plan="p1" href="#trial" data-i="pick1">اختر البداية</a>
+      </div>
+      <div class="plan hot">
+        <span class="tag" data-i="tag_hot">الأكثر طلباً</span>
+        <h3 data-i="n2">المتابعة</h3>
+        <div class="pr"><span>25</span> <small data-i="per">$ / شهر</small></div>
+        <ul><li data-i="b1">٨ حصص شهرياً (حصتين أسبوعياً)</li><li data-i="b2">حصص فردية</li><li data-i="b3">تقرير أسبوعي لولي الأمر</li><li data-i="b4">مراجعة الحفظ بين الحصص</li></ul>
+        <a class="btn pick" data-plan="p2" href="#trial" data-i="pick2">اختر المتابعة</a>
+      </div>
+      <div class="plan">
+        <h3 data-i="n3">التميّز</h3>
+        <div class="pr"><span>35</span> <small data-i="per">$ / شهر</small></div>
+        <ul><li data-i="c1">١٢ حصة شهرياً (٣ حصص أسبوعياً)</li><li data-i="c2">حصص فردية</li><li data-i="c3">خطة حفظ مخصصة</li><li data-i="c4">تقرير أسبوعي ومتابعة مباشرة</li></ul>
+        <a class="btn pick" data-plan="p3" href="#trial" data-i="pick3">اختر التميّز</a>
+      </div>
+    </div>
+    <p class="note" data-i="pk_note">خصم ٢٠٪ للأخ أو الأخت الثانية. الدفع بالبطاقة أو التحويل البنكي أو PayPal.</p>
+  </div>
+</section>
+
+<style>
+.form{background:var(--g);color:#fff;border-radius:24px;padding:30px 22px;display:grid;gap:14px}
+.form h2{color:#fff}
+.form label{font-weight:700;font-size:15px;display:block;margin-bottom:4px}
+.form input,.form select{width:100%;padding:13px 14px;border-radius:12px;border:0;font:inherit;background:#fff;color:var(--ink)}
+.two{display:grid;gap:14px}
+@media(min-width:640px){.two{grid-template-columns:1fr 1fr}}
+#out{display:none;background:rgba(255,255,255,.12);border-radius:14px;padding:16px;text-align:center}
+#out a{display:inline-block;margin-top:8px}
+.fine{color:#cfe3d9;font-size:14px}
+</style>
+<section class="sec" id="trial">
+  <div class="wrap">
+    <form class="form" id="f">
+      <h2 data-i="fm_h">احجز حصتك التجريبية المجانية</h2>
+      <p class="fine" data-i="fm_p">اكتب بياناتك وهنفتح لك واتساب برسالة جاهزة نكمل منها.</p>
+      <div class="two">
+        <div><label for="n" data-i="lb_n">اسمك</label><input id="n" required></div>
+        <div><label for="c" data-i="lb_c">البلد</label><input id="c" required data-ph="ph_c" placeholder="مثال: السعودية"></div>
+      </div>
+      <div class="two">
+        <div><label for="a" data-i="lb_a">عمر الطالب</label><input id="a" required data-ph="ph_a" placeholder="مثال: 9 سنوات"></div>
+        <div><label for="p" data-i="lb_p">الباقة المهتم بها</label>
+          <select id="p">
+            <option value="p0" data-i="o_p0">لسه مش متأكد</option>
+            <option value="p1" data-i="o_p1">البداية - 4 حصص</option>
+            <option value="p2" data-i="o_p2">المتابعة - 8 حصص</option>
+            <option value="p3" data-i="o_p3">التميز - 12 حصة</option>
+          </select></div>
+      </div>
+      <div><label for="t" data-i="lb_t">الطالب</label>
+        <select id="t">
+          <option value="t0" data-i="o_t0">ولد (أقل من 18 سنة)</option>
+          <option value="t1" data-i="o_t1">شاب أو رجل</option>
+          <option value="t2" data-i="o_t2">بنت (أقل من 18 سنة)</option>
+          <option value="t3" data-i="o_t3">سيدة</option>
+          <option value="t4" data-i="o_t4">غير ناطق بالعربية</option>
+        </select></div>
+      <button class="btn" type="submit" data-i="fm_btn">ابعت الطلب على واتساب</button>
+      <div id="out"><div data-i="out_t">جاهز! اختر الرقم الأنسب لك لفتح واتساب:</div><a class="btn" id="wa" href="#" target="_blank" rel="noopener" data-i="out_btn">واتساب مصر 🇪🇬</a> <a class="btn" id="wa2" href="#" target="_blank" rel="noopener" data-i="out_btn2">واتساب السعودية 🇸🇦</a></div>
+    </form>
+  </div>
+</section>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mut);margin-top:8px;font-size:16px}
+</style>
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <h2 data-i="faq_h">أسئلة شائعة</h2>
+    <p class="sub"></p>
+    <details><summary data-i="fq1">ينفع أتعلم لو مش بتكلم عربي؟</summary><p data-i="fa1">أيوه. بنبدأ من الحروف والنطق خطوة بخطوة بشرح مبسّط بالإنجليزية، من غير ما تحتاج تعرف أي عربي قبل كده.</p></details>
+    <details><summary data-i="fq2">مين بيدّرس لمين؟</summary><p data-i="fa2">الأولاد والشباب والرجال مع معلم، والبنات والسيدات مع معلمة.</p></details>
+    <details><summary data-i="fq3">الحصص بتتم إزاي؟</summary><p data-i="fa3">عبر مكالمة فيديو مباشرة من الموبايل أو الكمبيوتر، بدون برامج معقدة. هنرسل لك الرابط قبل كل حصة.</p></details>
+    <details><summary data-i="fq4">ينفع للأطفال الصغيرين؟</summary><p data-i="fa4">أكيد. الحصة مدتها ٣٠ دقيقة وبأسلوب مبسط ومشجع. ويفضل وجود ولي الأمر في أول حصتين.</p></details>
+    <details><summary data-i="fq5">لو ماقدرتش أحضر الحصة؟</summary><p data-i="fa5">تقدر تبلغنا قبل الموعد بـ ١٢ ساعة على الأقل وتتعوض الحصة في موعد تاني.</p></details>
+    <details><summary data-i="fq6">إزاي أدفع من خارج مصر؟</summary><p data-i="fa6">بالبطاقة البنكية، أو التحويل البنكي، أو PayPal. هنرسل لك رابط دفع آمن بعد الحصة التجريبية.</p></details>
+    <details><summary data-i="fq7">أقدر أوقف الاشتراك؟</summary><p data-i="fa7">أيوه، الاشتراك شهري وتقدر توقفه في أي وقت قبل بداية الشهر الجديد.</p></details>
+  </div>
+</section>
+
+<style>
+footer{background:var(--g);color:#cfe3d9;text-align:center;padding:36px 20px;font-size:15px}
+footer b{font-family:'Amiri',serif;font-size:26px;color:#fff;display:block}
+</style>
+<footer>
+  <b data-i="logo">سارة</b>
+  <span data-i="ft">أكاديمية سارة لتحفيظ القرآن · © 2026</span>
+</footer>
+
+<script>
+// رقم الواتساب بالصيغة الدولية بدون + أو أصفار
+var WA_NUMBER = "201202183344";   // مصر
+var WA_NUMBER2 = "966540801611";  // السعودية
+
+var EN = {
+  logo:"Sara", logo_sub:"Quran Memorization Academy", nav_trial:"Free trial lesson",
+  pill:"Live one-to-one lessons online",
+  h1:"Your child learns and memorizes the Quran <span>from home</span>, anywhere in the world",
+  hero_p:"A male teacher for boys and young men, and a female teacher for girls and women. Flexible schedules and weekly progress updates for parents. Start with a free trial lesson, then decide.",
+  b_book:"Book your trial lesson", b_pk:"See packages",
+  s1:"Free trial lesson", s2:"One-to-one or small groups", s3:"Flexible times for your time zone", s4:"Progress reports for parents",
+  how_h:"How do you start? 3 simple steps", how_sub:"From your first message to your first lesson, no complications.",
+  st1h:"Book a free trial", st1p:"Fill in the form below or message us on WhatsApp and we will set a time that suits your time zone.",
+  st2h:"Meet your teacher", st2p:"A level assessment in recitation and memorization, then a clear goal: tajweed, memorization or revision.",
+  st3h:"Choose your package and start", st3p:"If you liked the lesson, pick the package that fits and start your weekly schedule.",
+  t_h:"Male and female teachers, each student with the right teacher", t_sub:"Lessons are always with a teacher of the same gender as the student, for the family's comfort and the student's focus.",
+  t1h:"A male teacher for children and youth", t1p:"Lessons for boys and young men: memorization, revision and recitation correction in an encouraging style suited to their age.", t1s:"Boys, young men and men",
+  t2h:"A female teacher for girls and women", t2p:"Lessons for girls and women with a female teacher, in a comfortable setting and flexible times that suit family life.", t2s:"Girls and women",
+  na_h:"Quran lessons for non-Arabic speakers", na_sub:"If you or your child do not speak Arabic, you can start from zero, step by step, without embarrassment or pressure.",
+  l1h:"1. Letters and pronunciation", l1p:"Learn the Arabic letters and where they are pronounced, plus the Noorani Qaida, with correct pronunciation from day one.",
+  l2h:"2. Correct reading", l2p:"Move from letters to words and then verses, with direct correction in every lesson.",
+  l3h:"3. Tajweed and memorization", l3p:"Basic tajweed rules, then start memorizing short surahs with a plan that fits your level.",
+  na_note:"Simple explanations in English, calm one-to-one lessons, same packages and prices.", na_btn:"Book a free trial lesson",
+  why_h:"Why Sara Academy?", why_sub:"Built for busy parents and for families abroad who want a real connection to the Quran and the Arabic language.",
+  f1h:"One-to-one focus", f1p:"Every lesson is tailored to the student's level, not a crowded group class.",
+  f2h:"Times that fit your country", f2p:"Saudi Arabia, UAE, Europe, America: we arrange lessons around your time zone.",
+  f3h:"Parent follow-up", f3p:"Regular summaries of what was memorized and what needs revision, so you always know the progress.",
+  f4h:"For children and adults", f4p:"A simple, encouraging style for kids and a flexible programme for adults and beginners.",
+  pk_h:"Packages", pk_sub:"All packages are monthly. Prices in US dollars. Each lesson is 30 minutes.",
+  n1:"Starter", n2:"Follow-up", n3:"Excellence", per:"$ / month", tag_hot:"Most popular",
+  a1:"4 lessons a month (one a week)", a2:"One-to-one lessons", a3:"Monthly report for parents",
+  b1:"8 lessons a month (two a week)", b2:"One-to-one lessons", b3:"Weekly report for parents", b4:"Revision between lessons",
+  c1:"12 lessons a month (three a week)", c2:"One-to-one lessons", c3:"Personal memorization plan", c4:"Weekly report and direct follow-up",
+  pick1:"Choose Starter", pick2:"Choose Follow-up", pick3:"Choose Excellence",
+  pk_note:"20% discount for a second sibling. Pay by card, bank transfer or PayPal.",
+  fm_h:"Book your free trial lesson", fm_p:"Enter your details and WhatsApp will open with a ready message to continue.",
+  lb_n:"Your name", lb_c:"Country", lb_a:"Student's age", lb_p:"Package of interest", lb_t:"Student",
+  ph_c:"e.g. Saudi Arabia", ph_a:"e.g. 9 years",
+  o_p0:"Not sure yet", o_p1:"Starter - 4 lessons", o_p2:"Follow-up - 8 lessons", o_p3:"Excellence - 12 lessons",
+  o_t0:"Boy (under 18)", o_t1:"Young man or man", o_t2:"Girl (under 18)", o_t3:"Woman", o_t4:"Non-Arabic speaker",
+  fm_btn:"Send request on WhatsApp", out_t:"Ready! Choose the number that suits you to open WhatsApp:", out_btn:"WhatsApp Egypt 🇪🇬", out_btn2:"WhatsApp Saudi Arabia 🇸🇦",
+  faq_h:"FAQ",
+  fq1:"Can I learn if I don't speak Arabic?", fa1:"Yes. We start from letters and pronunciation, step by step, with simple explanations in English. You do not need to know any Arabic first.",
+  fq2:"Who teaches whom?", fa2:"Boys, young men and men study with a male teacher; girls and women with a female teacher.",
+  fq3:"How do lessons work?", fa3:"Live video call from a phone or computer, no complicated software. We send you the link before each lesson.",
+  fq4:"Is it suitable for young children?", fa4:"Of course. Lessons are 30 minutes in a simple, encouraging style. A parent should join the first two lessons.",
+  fq5:"What if I can't attend a lesson?", fa5:"Tell us at least 12 hours before and the lesson will be rescheduled.",
+  fq6:"How do I pay from outside Egypt?", fa6:"By bank card, bank transfer or PayPal. We will send a secure payment link after the trial lesson.",
+  fq7:"Can I cancel?", fa7:"Yes. Subscriptions are monthly and you can stop any time before the new month starts.",
+  ft:"Sara Academy for Quran Memorization · © 2026"
+};
+var TITLE = {ar:"أكاديمية سارة لتحفيظ القرآن — حصص أونلاين للأطفال والكبار", en:"Sara Academy — Online Quran Lessons for Kids and Adults"};
+var MSG = {
+  ar:{hi:"السلام عليكم، أريد حجز حصة تجريبية مجانية.", n:"الاسم", c:"البلد", a:"عمر الطالب", t:"الفئة", p:"الباقة"},
+  en:{hi:"Assalamu alaykum, I would like to book a free trial lesson.", n:"Name", c:"Country", a:"Student age", t:"Category", p:"Package"}
+};
+
+var nodes = document.querySelectorAll('[data-i]');
+var phs = document.querySelectorAll('[data-ph]');
+nodes.forEach(function(e){ e.setAttribute('data-ar', e.innerHTML); });
+phs.forEach(function(e){ e.setAttribute('data-ar', e.getAttribute('placeholder')); });
+
+var lang = 'ar';
+function setLang(l){
+  lang = l;
+  var en = (l === 'en');
+  document.documentElement.lang = l;
+  document.documentElement.dir = en ? 'ltr' : 'rtl';
+  nodes.forEach(function(e){
+    var k = e.getAttribute('data-i');
+    e.innerHTML = en ? EN[k] : e.getAttribute('data-ar');
+  });
+  phs.forEach(function(e){
+    var k = e.getAttribute('data-ph');
+    e.setAttribute('placeholder', en ? EN[k] : e.getAttribute('data-ar'));
+  });
+  document.title = TITLE[l];
+  document.getElementById('lb').textContent = en ? 'عربي' : 'English';
+  try { localStorage.setItem('lang', l); } catch(x){}
+}
+
+document.getElementById('lb').addEventListener('click', function(){
+  setLang(lang === 'ar' ? 'en' : 'ar');
+});
+
+(function(){
+  var q = (location.search.match(/[?&]lang=(ar|en)/) || [])[1];
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch(x){}
+  var start = q || saved || 'ar';
+  if (start === 'en') setLang('en');
+})();
+
+document.querySelectorAll('.pick').forEach(function(b){
+  b.addEventListener('click', function(){
+    var plan = b.getAttribute('data-plan');
+    var cat = b.getAttribute('data-cat');
+    if (plan) document.getElementById('p').value = plan;
+    if (cat) document.getElementById('t').value = cat;
+  });
+});
+
+document.getElementById('f').addEventListener('submit', function(e){
+  e.preventDefault();
+  var m = MSG[lang];
+  var ps = document.getElementById('p'), ts = document.getElementById('t');
+  var msg = m.hi + "\n" +
+    m.n + ": " + document.getElementById('n').value + "\n" +
+    m.c + ": " + document.getElementById('c').value + "\n" +
+    m.a + ": " + document.getElementById('a').value + "\n" +
+    m.t + ": " + ts.options[ts.selectedIndex].text + "\n" +
+    m.p + ": " + ps.options[ps.selectedIndex].text;
+  var q = "?text=" + encodeURIComponent(msg);
+  document.getElementById('wa').href = "https://wa.me/" + WA_NUMBER + q;
+  document.getElementById('wa2').href = "https://wa.me/" + WA_NUMBER2 + q;
+  document.getElementById('out').style.display = 'block';
+});
+</script>
+</body>
+</html>
